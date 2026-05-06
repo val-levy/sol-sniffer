@@ -1,0 +1,24 @@
+# Rust
+target/
+**/target/
+
+# Frontend
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+*.tsbuildinfo
+frontend/vite.config.d.ts
+frontend/vite.config.js
+
+# Cargo-generated build artifacts
+*.rs.bk
+
+# Editor and OS noise
+.DS_Store
+.idea/
+.vscode/
+
+# Local tooling
+.env
+.env.*

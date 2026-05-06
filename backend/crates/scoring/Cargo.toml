@@ -1,0 +1,8 @@
+[package]
+name = "scoring"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+heuristics = { path = "../heuristics" }
+serde.workspace = true

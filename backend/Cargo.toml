@@ -1,0 +1,30 @@
+[workspace]
+members = [
+    "crates/analyzer",
+    "crates/fetcher",
+    "crates/heuristics",
+    "crates/scoring",
+    "crates/sbpf",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "MIT"
+
+[workspace.dependencies]
+anyhow = "1"
+axum = { version = "0.7", features = ["json"] }
+base64 = "0.22"
+bincode = "1"
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+solana-client = "1.18"
+solana-program = "1.18"
+solana-sdk = "1.18"
+solana-transaction-status = "1.18"
+solana_rbpf = "0.8.3"
+thiserror = "1"

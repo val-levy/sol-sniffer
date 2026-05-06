@@ -1,0 +1,10 @@
+{
+  "name": "sol-sniffer",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cargo run --manifest-path backend/Cargo.toml -p analyzer",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "check:backend": "cargo check --manifest-path backend/Cargo.toml",
+    "check:frontend": "npm --prefix frontend run build"
+  }
+}

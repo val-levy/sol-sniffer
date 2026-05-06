@@ -1,0 +1,9 @@
+[package]
+name = "sbpf"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+solana_rbpf.workspace = true
+solana-sdk.workspace = true
+thiserror.workspace = true
